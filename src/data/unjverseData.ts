@@ -14,14 +14,6 @@ export interface CampusEvent {
   pressSummary: string;
 }
 
-export interface TeamMember {
-  id: string;
-  name: string;
-  role: string;
-  division: string;
-  initials: string;
-}
-
 export const CAMPUS_EVENTS: CampusEvent[] = [
   {
     id: 'evt-seminar-pendidikan',
@@ -123,36 +115,5 @@ export const HOW_IT_WORKS_STEPS = [
     title: 'Join Events and Create New Experiences.',
     description:
       'Hadiri acara, perluas jaringan komunitas di UNJ, dan ikuti rangkuman dokumentasi lewat Press Release.',
-  },
-];
-
-export const TEAM_MEMBERS: TeamMember[] = [
-  {
-    id: 'member-1',
-    name: 'Nadia Putri Rahmawati',
-    role: 'Project Lead & Product Strategy',
-    division: 'Product & Community',
-    initials: 'NP',
-  },
-  {
-    id: 'member-2',
-    name: 'Raka Pratama Wijaya',
-    role: 'UI/UX & Brand Designer',
-    division: 'Design Experience',
-    initials: 'RP',
-  },
-  {
-    id: 'member-3',
-    name: 'Fajar Nugroho Santoso',
-    role: 'Frontend & Mobile Developer',
-    division: 'Engineering',
-    initials: 'FN',
-  },
-  {
-    id: 'member-4',
-    name: 'Alya Zahra Kusuma',
-    role: 'Campus Partnership & Media',
-    division: 'Operations & PR',
-    initials: 'AZ',
   },
 ];
